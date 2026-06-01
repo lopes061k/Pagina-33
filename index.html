@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página 33 — A livraria online especializada em livros de comédia. Humor inteligente, stand-up, crônicas e memórias cômicas com entrega rápida.">
+    <meta name="theme-color" content="#FFD23F">
+    <title>Página 33 — Livros</title>
+
+    <!-- Google Fonts: Fredoka (títulos divertidos), Inter (corpo limpo), Caveat (acentos manuscritos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ HEADER ============ -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="#" class="logo" aria-label="Página 33 - Início">
+                <span class="logo-emoji">📖</span>
+                <span class="logo-text">Página 33</span>
+            </a>
+
+            <!-- Navegação -->
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#categorias" class="nav-link">Categorias</a></li>
+                    <li><a href="#livros" class="nav-link">Livros</a></li>
+                    <li><a href="#autores" class="nav-link">Autores</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                </ul>
+            </nav>
+
+            <!-- Ações (busca + carrinho) -->
+            <div class="header-actions">
+                <button class="icon-btn search-toggle" id="searchToggle" aria-label="Buscar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                </button>
+                <button class="icon-btn cart-btn" id="cartBtn" aria-label="Carrinho">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 0 1-8 0"/>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Barra de busca expansível -->
+        <div class="search-bar" id="searchBar">
+            <div class="container search-bar-inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"/>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+                <input type="text" placeholder="Busque por livro, autor ou assunto..." id="searchInput">
+                <button class="search-close" id="searchClose">✕</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============ HERO ============ -->
+        <section class="hero" id="inicio">
+            <!-- Formas decorativas flutuantes -->
+            <div class="hero-shapes">
+                <div class="shape shape-1">📚</div>
+                <div class="shape shape-2">😆</div>
+                <div class="shape shape-3">🎭</div>
+                <div class="shape shape-4">✨</div>
+                <div class="shape shape-5">😂</div>
+                <div class="shape shape-6">📖</div>
+            </div>
+
+            <div class="container hero-content">
+                <span class="hero-tag">🎪 Novidades toda semana</span>
+                <h1 class="hero-title">
+                    Livros que fazem<br>
+                    <span class="hero-title-accent">você rir alto</span> <span class="wave">👋</span>
+                </h1>
+                <p class="hero-subtitle">
+                    A livraria online especializada em humor inteligente.
+                    Stand-up, crônicas, memórias cômicas e tudo que arranca gargalhadas
+                    — direto na sua porta.
+                </p>
+                <div class="hero-actions">
+                    <a href="#livros" class="btn btn-primary">
+                        Ver os livros
+                        <span class="btn-icon">→</span>
+                    </a>
+                    <a href="#categorias" class="btn btn-ghost">Explorar categorias</a>
+                </div>
+
+                <!-- Indicadores rápidos -->
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">+2.500</span>
+                        <span class="hero-stat-label">livros de humor</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">+300</span>
+                        <span class="hero-stat-label">autores cômicos</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-number">24h</span>
+                        <span class="hero-stat-label">entrega expressa</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CATEGORIAS ============ -->
+        <section class="categories section" id="categorias">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">🗂️ Categorias</span>
+                    <h2 class="section-title">Escolha seu tipo de riso</h2>
+                    <p class="section-description">
+                        Do sarcaso refinado à comédia pastelão. Temos um humor para cada humor.
+                    </p>
+                </div>
+
+                <div class="categories-grid">
+                    <!-- Categoria 1 -->
+                    <a href="#livros" class="category-card" data-category="standup">
+                        <div class="category-icon">🎤</div>
+                        <h3 class="category-title">Stand-Up</h3>
+                        <p class="category-count">184 livros</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <!-- Categoria 2 -->
+                    <a href="#livros" class="category-card category-card-alt" data-category="cronicas">
+                        <div class="category-icon">✍️</div>
+                        <h3 class="category-title">Crônicas</h3>
+                        <p class="category-count">327 livros</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <!-- Categoria 3 -->
+                    <a href="#livros" class="category-card category-card-alt2" data-category="memorias">
+                        <div class="category-icon">📝</div>
+                        <h3 class="category-title">Memórias Cômicas</h3>
+                        <p class="category-count">98 livros</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <!-- Categoria 4 -->
+                    <a href="#livros" class="category-card category-card-alt3" data-category="sátira">
+                        <div class="category-icon">🎭</div>
+                        <h3 class="category-title">Sátira & Ironia</h3>
+                        <p class="category-count">156 livros</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <!-- Categoria 5 -->
+                    <a href="#livros" class="category-card category-card-alt" data-category="hq">
+                        <div class="category-icon">💥</div>
+                        <h3 class="category-title">HQs & Graphic Novels</h3>
+                        <p class="category-count">241 livros</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+
+                    <!-- Categoria 6 -->
+                    <a href="#livros" class="category-card category-card-alt2" data-category="infantil">
+                        <div class="category-icon">🧸</div>
+                        <h3 class="category-title">Infantil Divertido</h3>
+                        <p class="category-count">203 livros</p>
+                        <span class="category-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ LIVROS EM DESTAQUE ============ -->
+        <section class="books section" id="livros">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">🔥 Mais vendidos</span>
+                    <h2 class="section-title">Os que mais fazem rir</h2>
+                    <p class="section-description">
+                        Os campeões de audiência — selecionados por quem realmente entende de humor.
+                    </p>
+                </div>
+
+                <!-- Filtros -->
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="standup">Stand-Up</button>
+                    <button class="filter-btn" data-filter="cronicas">Crônicas</button>
+                    <button class="filter-btn" data-filter="memorias">Memórias</button>
+                    <button class="filter-btn" data-filter="sátira">Sátira</button>
+                </div>
+
+                <!-- Grid de livros -->
+                <div class="books-grid" id="booksGrid">
+                    <!-- Livro 1 -->
+                    <article class="book-card" data-category="standup">
+                        <div class="book-cover book-cover-1">
+                            <span class="book-emoji">🎤</span>
+                            <span class="book-cover-title">Rindo à<br>Toa</span>
+                            <span class="book-badge">🔥 Novo</span>
+                            <button class="book-fav" aria-label="Favoritar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="book-info">
+                            <span class="book-category">Stand-Up</span>
+                            <h3 class="book-title">Rindo à Toa</h3>
+                            <p class="book-author">por Márcio Canuto</p>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(342)</span>
+                            </div>
+                            <div class="book-footer">
+                                <div class="book-price">
+                                    <span class="price-old">R$ 59,90</span>
+                                    <span class="price-now">R$ 42,90</span>
+                                </div>
+                                <button class="btn-add" data-title="Rindo à Toa" data-price="42.90">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <line x1="12" y1="5" x2="12" y2="19"/>
+                                        <line x1="5" y1="12" x2="19" y2="12"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Livro 2 -->
+                    <article class="book-card" data-category="cronicas">
+                        <div class="book-cover book-cover-2">
+                            <span class="book-emoji">😂</span>
+                            <span class="book-cover-title">Diário de<br>um Caótico</span>
+                            <span class="book-badge book-badge-best">⭐ Best-seller</span>
+                            <button class="book-fav" aria-label="Favoritar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="book-info">
+                            <span class="book-category">Crônicas</span>
+                            <h3 class="book-title">Diário de um Caótico</h3>
+                            <p class="book-author">por Helena Vasconcelos</p>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(891)</span>
+                            </div>
+                            <div class="book-footer">
+                                <div class="book-price">
+                                    <span class="price-now">R$ 49,90</span>
+                                </div>
+                                <button class="btn-add" data-title="Diário de um Caótico" data-price="49.90">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <line x1="12" y1="5" x2="12" y2="19"/>
+                                        <line x1="5" y1="12" x2="19" y2="12"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Livro 3 -->
+                    <article class="book-card" data-category="memorias">
+                        <div class="book-cover book-cover-3">
+                            <span class="book-emoji">📝</span>
+                            <span class="book-cover-title">Minha Vida<br>Em Erros</span>
+                            <button class="book-fav" aria-label="Favoritar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="book-info">
+                            <span class="book-category">Memórias</span>
+                            <h3 class="book-title">Minha Vida em Erros</h3>
+                            <p class="book-author">por Ricardo Amaral</p>
+                            <div class="book-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(156)</span>
+                            </div>
+                            <div class="book-footer">
+                                <div class="book-price">
+                                    <span class="price-old">R$ 54,90</span>
+                                    <span class="price-now">R$ 39,90</span>
+                                </div>
+                                <button class="btn-add" data-title="Minha Vida em Erros" data-price="39.90">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <line x1="12" y1="5" x2="12" y2="19"/>
+                                        <line x1="5" y1="12" x2="19" y2="12"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Livro 4 -->
+                    <article class="book-card" data-category="sátira">
+                        <div class="book-cover book-cover-4">
+                            <span class="book-emoji">🎭</span>
+                            <span class="book-cover-title">O Guia do<br>Cínico</span>
+                            <span class="book-badge">💎 Edição Especial</span>
+                            <button class="book-fav" aria-label="Favoritar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="book-info">
+                            <span class="book-category">Sátira</span>
+                            <h3 class="book-title">O Guia do Cínico</h3>
+                            <p class="book-author">por Tomás Brandão</p>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(523)</span>
+                            </div>
+                            <div class="book-footer">
+                                <div class="book-price">
+                                    <span class="price-now">R$ 64,90</span>
+                                </div>
+                                <button class="btn-add" data-title="O Guia do Cínico" data-price="64.90">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <line x1="12" y1="5" x2="12" y2="19"/>
+                                        <line x1="5" y1="12" x2="19" y2="12"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Livro 5 -->
+                    <article class="book-card" data-category="standup">
+                        <div class="book-cover book-cover-5">
+                            <span class="book-emoji">🤣</span>
+                            <span class="book-cover-title">Nada a<br>Declarar</span>
+                            <button class="book-fav" aria-label="Favoritar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="book-info">
+                            <span class="book-category">Stand-Up</span>
+                            <h3 class="book-title">Nada a Declarar</h3>
+                            <p class="book-author">por Lúcia Ferraz</p>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(267)</span>
+                            </div>
+                            <div class="book-footer">
+                                <div class="book-price">
+                                    <span class="price-old">R$ 47,90</span>
+                                    <span class="price-now">R$ 34,90</span>
+                                </div>
+                                <button class="btn-add" data-title="Nada a Declarar" data-price="34.90">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <line x1="12" y1="5" x2="12" y2="19"/>
+                                        <line x1="5" y1="12" x2="19" y2="12"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Livro 6 -->
+                    <article class="book-card" data-category="cronicas">
+                        <div class="book-cover book-cover-6">
+                            <span class="book-emoji">😆</span>
+                            <span class="book-cover-title">Crônicas<br>do Caos</span>
+                            <button class="book-fav" aria-label="Favoritar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="book-info">
+                            <span class="book-category">Crônicas</span>
+                            <h3 class="book-title">Crônicas do Caos</h3>
+                            <p class="book-author">por Beatriz Prado</p>
+                            <div class="book-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="rating-count">(98)</span>
+                            </div>
+                            <div class="book-footer">
+                                <div class="book-price">
+                                    <span class="price-now">R$ 44,90</span>
+                                </div>
+                                <button class="btn-add" data-title="Crônicas do Caos" data-price="44.90">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <line x1="12" y1="5" x2="12" y2="19"/>
+                                        <line x1="5" y1="12" x2="19" y2="12"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Livro 7 -->
+                    <article class="book-card" data-category="memorias">
+                        <div class="book-cover book-cover-7">
+                            <span class="book-emoji">🤪</span>
+                            <span class="book-cover-title">Confissões<br>de um Tio</span>
+                            <span class="book-badge book-badge-best">⭐ Best-seller</span>
+                            <button class="book-fav" aria-label="Favoritar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="book-info">
+                            <span class="book-category">Memórias</span>
+                            <h3 class="book-title">Confissões de um Tio</h3>
+                            <p class="book-author">por Daniel Moreira</p>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(412)</span>
+                            </div>
+                            <div class="book-footer">
+                                <div class="book-price">
+                                    <span class="price-old">R$ 52,90</span>
+                                    <span class="price-now">R$ 38,90</span>
+                                </div>
+                                <button class="btn-add" data-title="Confissões de um Tio" data-price="38.90">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <line x1="12" y1="5" x2="12" y2="19"/>
+                                        <line x1="5" y1="12" x2="19" y2="12"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Livro 8 -->
+                    <article class="book-card" data-category="sátira">
+                        <div class="book-cover book-cover-8">
+                            <span class="book-emoji">🤓</span>
+                            <span class="book-cover-title">Manual do<br>Adulto</span>
+                            <span class="book-badge">🔥 Novo</span>
+                            <button class="book-fav" aria-label="Favoritar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="book-info">
+                            <span class="book-category">Sátira</span>
+                            <h3 class="book-title">Manual do Adulto</h3>
+                            <p class="book-author">por Juliana Neves</p>
+                            <div class="book-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="rating-count">(678)</span>
+                            </div>
+                            <div class="book-footer">
+                                <div class="book-price">
+                                    <span class="price-now">R$ 46,90</span>
+                                </div>
+                                <button class="btn-add" data-title="Manual do Adulto" data-price="46.90">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <line x1="12" y1="5" x2="12" y2="19"/>
+                                        <line x1="5" y1="12" x2="19" y2="12"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="books-more">
+                    <a href="#" class="btn btn-primary">Ver todos os livros →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SEÇÃO AUTORES ============ -->
+        <section class="authors section" id="autores">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">🌟 Autores</span>
+                    <h2 class="section-title">Os comediantes que viraram escritores</h2>
+                    <p class="section-description">
+                        Humoristas, cronistas e satíricos que dominam a arte de fazer rir entre páginas.
+                    </p>
+                </div>
+
+                <div class="authors-grid">
+                    <div class="author-card">
+                        <div class="author-avatar author-avatar-1">MC</div>
+                        <h3 class="author-name">Márcio Canuto</h3>
+                        <p class="author-role">Stand-up comedian</p>
+                        <span class="author-books">12 livros publicados</span>
+                    </div>
+                    <div class="author-card">
+                        <div class="author-avatar author-avatar-2">HV</div>
+                        <h3 class="author-name">Helena Vasconcelos</h3>
+                        <p class="author-role">Cronista & blogueira</p>
+                        <span class="author-books">8 livros publicados</span>
+                    </div>
+                    <div class="author-card">
+                        <div class="author-avatar author-avatar-3">RA</div>
+                        <h3 class="author-name">Ricardo Amaral</h3>
+                        <p class="author-role">Memorialista cômico</p>
+                        <span class="author-books">5 livros publicados</span>
+                    </div>
+                    <div class="author-card">
+                        <div class="author-avatar author-avatar-4">TB</div>
+                        <h3 class="author-name">Tomás Brandão</h3>
+                        <p class="author-role">Sátiro profissional</p>
+                        <span class="author-books">9 livros publicados</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ POR QUE LER COMÉDIA ============ -->
+        <section class="why section" id="sobre">
+            <div class="container why-grid">
+                <div class="why-content reveal">
+                    <span class="section-tag">😄 Por que ler comédia?</span>
+                    <h2 class="section-title">Rir é coisa séria (e saudável)</h2>
+                    <p>
+                        A comédia literária vai muito além da piada fácil. Ela observa o mundo,
+                        provoca pensamento, quebra tabus e — o mais importante — nos lembra
+                        que a vida fica mais leve quando rimos dela.
+                    </p>
+                    <ul class="why-list">
+                        <li>
+                            <span class="why-icon">🧠</span>
+                            <div>
+                                <strong>Humor inteligente</strong>
+                                <p>Escritores que observam o mundo com um olhar único e afiado.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="why-icon">💆</span>
+                            <div>
+                                <strong>Terapia entre páginas</strong>
+                                <p>Rir reduz o estresse, melhora o humor e faz bem pro coração.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="why-icon">🎁</span>
+                            <div>
+                                <strong>Presente perfeito</strong>
+                                <p>O livro que arranca risadas é o presente que ninguém esquece.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="why-visual reveal">
+                    <div class="why-card">
+                        <div class="why-card-emoji">📚😂</div>
+                        <h3 class="why-card-title">Clube do Riso</h3>
+                        <p class="why-card-text">
+                            Assine nosso clube mensal e receba em casa um livro surpresa
+                            de comédia + brindes exclusivos toda primeira sexta do mês.
+                        </p>
+                        <a href="#" class="btn btn-primary">Quero assinar →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ NEWSLETTER ============ -->
+        <section class="newsletter section">
+            <div class="container newsletter-box">
+                <div class="newsletter-emoji">📬</div>
+                <h2 class="newsletter-title">Riso na sua caixa de entrada</h2>
+                <p class="newsletter-text">
+                    Receba semanalmente recomendações, descontos exclusivos e novidades
+                    que fazem você dar aquela risada antes mesmo de abrir o livro.
+                </p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="seu@email.com" required>
+                    <button type="submit" class="btn btn-primary">Assinar grátis</button>
+                </form>
+                <p class="newsletter-note">Zero spam. Só risadas. Prometemos. 🤞</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-emoji">📖</span>
+                        <span class="logo-text">Página 33</span>
+                    </a>
+                    <p>A livraria online que leva o humor a sério — mas não demais.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#categorias">Categorias</a></li>
+                        <li><a href="#livros">Livros</a></li>
+                        <li><a href="#autores">Autores</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Ajuda</h4>
+                    <ul>
+                        <li><a href="#">Como comprar</a></li>
+                        <li><a href="#">Frete e entrega</a></li>
+                        <li><a href="#">Trocas e devoluções</a></li>
+                        <li><a href="#">Fale conosco</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Redes</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+                        <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Página 33 Livros. Todos os direitos reservados (mas o riso é livre).</p>
+                <p>Feito com 😂 e muito ☕</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ CARRINHO SIDEBAR ============ -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar" aria-label="Carrinho de compras">
+        <div class="cart-header">
+            <h3>🛒 Seu carrinho</h3>
+            <button class="cart-close" id="cartClose" aria-label="Fechar carrinho">✕</button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <p class="cart-empty">Seu carrinho está vazio 😢<br>Que tal dar uma olhada nos livros?</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button class="btn btn-primary btn-full" id="checkoutBtn">Finalizar compra →</button>
+        </div>
+    </aside>
+
+    <!-- Toast de notificação -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
